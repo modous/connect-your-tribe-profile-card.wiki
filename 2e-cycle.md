@@ -44,3 +44,8 @@ Ik heb mijn website door de Lighthouse check gehaald en dit kwam uit de test:
 
 Zoals je ziet heb ik 100% accessibility en zijn er geen problemen ondervonden.
 
+Verder heb ik 2 issues gekregen waarvan 1 ging over spaties in mijn code, Dit heb ik bewust gedaan om duidelijkheid te hebben in structuur. De andere issue die ik had was over dat mijn navigatie beter in mijn head partial kon. 
+Dit heb ik kunnen regelen:
+
+<img width="1026" alt="image" src="https://user-images.githubusercontent.com/34092733/219037378-37621bc8-8713-4909-a0cc-fb912a788b7e.png">
+
