@@ -9,9 +9,11 @@ De schetsen zien er zo uit:
 
 <img width="545" alt="image" src="https://user-images.githubusercontent.com/34092733/219030455-4acbc233-7d1f-4f31-b525-c0b969b49765.png">
 
+
 # Bouwen
 
 Ik heb bij het bouwen niet veel moeite gehad met de nieuwe omgeving. De ik heb de javascript file in mijn foot partial gezet:
+
 
 <img width="507" alt="image" src="https://user-images.githubusercontent.com/34092733/219030758-28f0b62e-e942-4a0d-9595-9aae4d9281e9.png">
 
