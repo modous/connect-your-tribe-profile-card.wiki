@@ -22,10 +22,11 @@ En in de head partial hoefde ik ook niet veel aan te passen.
 
 In de index.ejs file heb ik van de API gegevens opgehaald:
 
-<img width="622" alt="image" src="https://user-images.githubusercontent.com/34092733/219034543-4a376f4a-ee19-42b0-9b65-16c47c0edb09.png">
-
+<img width="654" alt="image" src="https://user-images.githubusercontent.com/34092733/219034770-2becc6a5-bf6a-45a9-aca2-bec1e805d194.png">
 
 en in de index.js heb ik een route gemaakt naar mijn about pagina:
+
+
 <img width="303" alt="image" src="https://user-images.githubusercontent.com/34092733/219031570-f5a6449c-71d1-4236-a730-89433b580ca2.png">
 
 Ik heb voor deze opdracht niet veel gebruik gemaakt van custom properties. Wel maak ik gebruik van de vh en svh waarmee je op verschillende devices alle content in het midden van je scherm ziet:
