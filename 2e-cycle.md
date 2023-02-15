@@ -1,6 +1,6 @@
 # Analyseren
 
-In deze sprint concentreerde het team zich op het server-side maken van hun sprint 1-project, met behulp van het nieuwe semester op Data-driven-web. De eerste dag werd voornamelijk besteed aan software-installatie, te beginnen met Node, waarmee JavaScript aan de serverzijde kan worden uitgevoerd. Na het installeren van Node en het forken van de repository, opende de auteur de pakketbron in VS Code en gebruikte de terminal om opdrachtregels uit te voeren. Ze volgden de instructies van het college en voerden "npm install & npm start" uit, wat hen een lokale URL opleverde: localhost:8000. Hiermee kon je de website bekijken.
+In deze sprint moesten wij als team een server-side project maken van sprint 1, met behulp van het nieuwe semester op Data-driven-web. De eerste dag werd voornamelijk besteed aan software-installatie, te beginnen met Node, waarmee JavaScript aan de serverzijde kan worden uitgevoerd. Na het installeren van Node en het forken van de repository, opende ik de pakketbron in VS Code en gebruikte de terminal om opdrachtregels uit te voeren. Ik volgde de instructies van het college en voerde "npm install & npm start" uit, wat een lokale URL opleverde: localhost:8000. Hiermee kon je de website bekijken.
 
 # Ontwerpen
 
