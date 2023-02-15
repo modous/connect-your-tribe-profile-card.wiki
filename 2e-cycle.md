@@ -22,8 +22,7 @@ En in de head partial hoefde ik ook niet veel aan te passen.
 
 In de index.ejs file heb ik van de API gegevens opgehaald:
 
-<br>
-<img width="499" alt="image" src="https://user-images.githubusercontent.com/34092733/219031392-dda2346c-4348-48e4-b321-f2c2a3356d9e.png">
+<img width="622" alt="image" src="https://user-images.githubusercontent.com/34092733/219034543-4a376f4a-ee19-42b0-9b65-16c47c0edb09.png">
 
 
 en in de index.js heb ik een route gemaakt naar mijn about pagina:
